@@ -1,11 +1,18 @@
-I'm a software developer from Spain who builds for fun and profit. Some of the projects I have worked on are:
+I’m Alberto Gallego. I build software, write, take photos, and explore whatever catches my attention.
 
-- [Picmal](https://picmal.app) - Your Mac's media toolkit
-- [Cozy](https://cozyjournal.app) - A private journal that stays yours
-- [Tejuelo](https://tejuelo.com) - A simple bookmark manager
-- [Lumiv](https://lumivapp.com) - Automatic blue light screen filter
-- [Natural.fm](https://naturalfm.com/) - Your natural sounds radio for those days when nature is too far away from home
+**Working on**
 
-If you are looking to launch a project or need an extra pair of hands to move things forward, feel free to email me and we can chat.
+- [Picmal](https://picmal.app): a converter that stays on your Mac
+- [Cozy](https://cozyjournal.app): a private journal that stays yours
+- [Tejuelo](https://tejuelo.com): a simple bookmark manager
 
-👉🏼 hello@albertogalca.com
+**Before that**
+
+- [Lumiv](https://lumivapp.com): blue light filtering on a Mac
+- [Natural FM](https://naturalfm.com/): nature sounds for city days
+
+**Bring the idea. I’ll build the app with you.**
+
+I work like a technical cofounder, not a freelancer you need to manage. Together we figure out the business model, the design and how it scales. I’ve been writing code for ten years and working for myself since 2019, building mobile, desktop and web apps for founders and small teams. [See my work](https://albertogalca.com/work/).
+
+My inbox is always open: [hello@albertogalca.com](mailto:hello@albertogalca.com). I write at [albertogalca.com](https://albertogalca.com/).
